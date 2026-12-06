@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Library System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Smart Library</h1>
+    <p>Library Management Dashboard</p>
+</header>
+
+<div class="dashboard">
+    <div class="card">
+        <h2 id="totalBooks">0</h2>
+        <p>Total Books</p>
+    </div>
+
+    <div class="card">
+        <h2 id="issuedBooks">0</h2>
+        <p>Issued Books</p>
+    </div>
+
+    <div class="card">
+        <h2 id="availableBooks">0</h2>
+        <p>Available Books</p>
+    </div>
+</div>
+
+<section>
+    <h2>Add New Book</h2>
+    <input id="bookName" placeholder="Enter book name">
+    <input id="author" placeholder="Enter author name">
+    <button onclick="addBook()">Add Book</button>
+</section>
+
+<section>
+    <h2>Book Collection</h2>
+    <ul id="bookList"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
